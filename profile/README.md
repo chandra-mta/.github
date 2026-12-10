@@ -29,3 +29,7 @@ Some of the trending examples include tracking changes in HRC gain, and tracking
 **flask-usint**
 - Released **v2.5.0** (December 2026), improving logging for database transactions, server-side session handling, and workflow features.
 - Rebuilt USINT as a Flask SQLAlchemy app (started March 2025), replacing the older Perl-CGI USINT and the text file database version in Ocat_Flask_App.
+
+## Organization
+
+![MTA Organization Architecture](./MTA_roles.png)
